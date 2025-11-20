@@ -1,0 +1,10 @@
+##env
+env=dev
+
+# MySQL
+mysql.host=42.51.0.222
+
+
+Kafka.bootstrap.servers=172.24.56.116:9092
+REALTIME.KAFKA.LOG.TOPIC=realtime_log2
+mysql.database=realtime_v3
