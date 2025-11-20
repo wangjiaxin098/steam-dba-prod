@@ -229,10 +229,8 @@ public class UnifiedThreeStreamProcessing {
 
         // 写入 Doris
         merged
-                .map(DorisSink::toDorisJson)  // 转成 JSON 字符串
                 .addSink(new DorisSink())
                 .name("doris_sink");
-
     }
 
     // ==================== 敏感词方法 ====================
